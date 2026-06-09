@@ -6,14 +6,14 @@ import { sanitizeString, sanitizeURL, sanitizeNumber, rateLimit } from '../../li
 
 const MOCK_DATA = {
   menu: [
-    { id: '1', name: 'Cinnamon Roll vanilla', category: 'Pastries', price: '100', imageUrl: 'https://images.unsplash.com/photo-1509365465985-25d11c17e812?q=80&w=600&auto=format&fit=crop', description: 'Classic cinnamon roll with vanilla icing.' },
-    { id: '2', name: 'Peanut butter swirl roll', category: 'Pastries', price: '200', imageUrl: 'https://images.unsplash.com/photo-1555507015-1c5be4ba10fc?q=80&w=600&auto=format&fit=crop', description: 'Rich peanut butter swirled into a warm roll.' },
-    { id: '3', name: 'Caramel roll', category: 'Pastries', price: '100', imageUrl: 'https://images.unsplash.com/photo-1621236378699-8597faf6a176?q=80&w=600&auto=format&fit=crop', description: 'Decadent caramel sauce roll.' },
-    { id: '4', name: 'Chocolate sauce roll', category: 'Pastries', price: '100', imageUrl: 'https://images.unsplash.com/photo-1605807646983-377bc5a76493?q=80&w=600&auto=format&fit=crop', description: 'Drizzled with rich chocolate sauce.' },
-    { id: '5', name: 'Pinrger wilat', category: 'Food', price: '100', imageUrl: 'https://images.unsplash.com/photo-1626804475297-4160aae01bc2?q=80&w=600&auto=format&fit=crop', description: 'Our signature wrap.' },
-    { id: '6', name: 'Indomie wrap', category: 'Food', price: '200', imageUrl: 'https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?q=80&w=600&auto=format&fit=crop', description: 'Spicy Indomie wrapped up perfectly.' },
-    { id: '7', name: 'Ginger beer', category: 'Drinks', price: '100', imageUrl: 'https://images.unsplash.com/photo-1614316151680-e7f095147823?q=80&w=600&auto=format&fit=crop', description: 'Refreshing ginger beer.' },
-    { id: '8', name: 'Pineapple mint drink', category: 'Drinks', price: '100', imageUrl: 'https://images.unsplash.com/photo-1515823662972-da6a2b4d3002?q=80&w=600&auto=format&fit=crop', description: 'Cool pineapple and mint blend.' }
+    { id: '1', name: 'Cinnamon Rolls', category: 'Rolls', price: '100', imageUrl: 'https://images.unsplash.com/photo-1509365465985-25d11c17e812?q=80&w=600&auto=format&fit=crop', description: 'Classic, soft, glazed cinnamon roll with swirls of warm cinnamon.' },
+    { id: '2', name: 'Peanut Butter Rolls', category: 'Rolls', price: '200', imageUrl: 'https://images.unsplash.com/photo-1612182233598-5765b88f3cc4?q=80&w=600&auto=format&fit=crop', description: 'A warm roll drizzled with rich, creamy peanut butter sauce.' },
+    { id: '3', name: 'Caramel Rolls', category: 'Rolls', price: '100', imageUrl: 'https://images.unsplash.com/photo-1621236378699-8597faf6a176?q=80&w=600&auto=format&fit=crop', description: 'Topped with a thick, glossy caramel glaze that melts in your mouth.' },
+    { id: '4', name: 'Chocolate Rolls', category: 'Rolls', price: '100', imageUrl: 'https://images.unsplash.com/photo-1558326567-98ae2405596b?q=80&w=600&auto=format&fit=crop', description: 'Drizzled with decadent dark chocolate for the ultimate indulgence.' },
+    { id: '5', name: 'Vanilla Rolls', category: 'Rolls', price: '100', imageUrl: 'https://images.unsplash.com/photo-1634118520179-0c78b72df69a?q=80&w=600&auto=format&fit=crop', description: 'A soft roll topped with smooth, bright white vanilla icing.' },
+    { id: '6', name: 'Pizza', category: 'Food', price: '250', imageUrl: 'https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?q=80&w=600&auto=format&fit=crop', description: 'Fresh, wood-fired style pepperoni pizza with melted cheese pull.' },
+    { id: '7', name: 'Indomie Wrap', category: 'Food', price: '200', imageUrl: 'https://images.unsplash.com/photo-1626700051175-6818013e1d4f?q=80&w=600&auto=format&fit=crop', description: 'Fusion-style wrap with seasoned noodles, spices, and vegetables.' },
+    { id: '8', name: 'Pineapple Mint', category: 'Drinks', price: '100', imageUrl: 'https://images.unsplash.com/photo-1513558161293-cdaf765ed514?q=80&w=600&auto=format&fit=crop', description: 'Refreshing pineapple mocktail with fresh mint leaves.' }
   ],
   settings: { address: 'Thika Runda near Imperial college opposite Affordable housing', phone: '0794742165', hours: 'MON-SUN 8:00AM to 8:00PM' }
 };
